@@ -41,9 +41,9 @@ pipeline{
             steps{
               EMAILTEXT(
                 subject:"NestJS App Deployed
-                Successfully on EC2"
+                Successfully on EC2",
                 body:"Your Nest JS app Is Deployed
-                http://16.179.196.104:${PORT}/"
+                http://16.179.196.104:${PORT}/",
                 to: "${EMAIL}"
               )
             }
